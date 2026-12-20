@@ -32,5 +32,25 @@ Power BI Desktop, DAX, Power Query
 - `Finance_Project.pbix` - Power BI file
 - `FINANCE_PROJECT.pdf` - Dashboard export
 - `images/` - Dashboard screenshots
+  
+  ## Dashboard Screenshots(overview)
+
+### 1. Finance Sales & Transactions
+![Overview](Screenshot%202026-12-20%20213926.png)
+
+### 2. Sales Analysis
+![Sales Analysis](Screenshot%202026-12-20%20213949.png)
+
+### 3. Profit Analysis
+![Profit Analysis](Screenshot%202026-12-20%20214004.png)
+
+### 4. Performance Analysis
+![Performance Analysis](Screenshot%202026-12-20%20214025.png)
+
+### 5. Product Analysis
+![Product Analysis](Screenshot%202026-12-20%20214041.png)
+
+### 6. Regional Analysis
+![Regional Analysis](Screenshot%202026-12-20%20214056.png)
 
 
