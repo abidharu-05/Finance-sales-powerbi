@@ -32,5 +32,5 @@ Power BI Desktop, DAX, Power Query
 - `Finance_Project.pbix` - Power BI file
 - `FINANCE_PROJECT.pdf` - Dashboard export
 - `images/` - Dashboard screenshots
-Dharshini R
+
 
